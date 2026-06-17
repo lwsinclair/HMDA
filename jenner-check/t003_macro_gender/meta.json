@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_macro_gender",
+  "source_file": "Macros/Gender.sas",
+  "source_blob_sha": "ec15e8877dc2a7a3de1e843f733ae192a2a7db54",
+  "source_commit": "d814295bb03be21ff931ff19b26873f4ec5fe4b8",
+  "tier": "real_data",
+  "notes": "Caller for the %gender applicant/co-applicant gender-flag macro (verbatim); 10-row inline mock loan extract (appsex/coapsex codes). Verifies male/female/samesex/diffsex/withsex/sexnp/sexna flags across the macro's branch logic."
+}

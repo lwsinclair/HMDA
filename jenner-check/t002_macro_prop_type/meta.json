@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_prop_type",
+  "source_file": "Macros/Prop_type.sas",
+  "source_blob_sha": "bb6520c8708990fb5339b8c5cac03bbe535a7457",
+  "source_commit": "d814295bb03be21ff931ff19b26873f4ec5fe4b8",
+  "tier": "real_data",
+  "notes": "Caller for the %prop_type property-type flag macro (verbatim) with year=2005 (post-2003 branch reads numeric ); 10-row inline mock loan extract. Verifies prop1_4/prop1_4m/prop5/prop_man/prop_miss/hasProp."
+}

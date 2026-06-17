@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_macro_racecalc_04",
+  "source_file": "Macros/Racecalc_04.sas",
+  "source_blob_sha": "51d85ba6e9cee51df1e224689b10b1f935254ad1",
+  "source_commit": "d814295bb03be21ff931ff19b26873f4ec5fe4b8",
+  "tier": "real_data",
+  "notes": "Caller for the %racecalc_04 race/ethnicity flag macro (verbatim); 10-row inline mock loan extract (apprac/coaprac/ethn/coapethn/race2/coaprac2). Verifies hi/wh/bl/as/ind/withrace/minority/mxd flags across the macro's race-recode branches."
+}

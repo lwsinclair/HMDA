@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_macro_purp_type",
+  "source_file": "Macros/Purp_type.sas",
+  "source_blob_sha": "23f0754274135107fdba262ee587dc498838c5dc",
+  "source_commit": "d814295bb03be21ff931ff19b26873f4ec5fe4b8",
+  "tier": "real_data",
+  "notes": "Caller for the %purp_type loan-purpose flag macro (verbatim) with year=2005; exercised against a 10-row inline mock HMDA loan extract (type + purpose codes). Verifies purch/impr/refin/multi flags and purpose4cat recode."
+}

@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA loans
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote loans (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA flags
+
+
+NOTE: Read 10 rows from loans.
+NOTE: Wrote flags (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=flags
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_purch.spec.json
+NOTE: ODS plot written: freq_impr.spec.json
+NOTE: ODS plot written: freq_refin.spec.json
+NOTE: ODS plot written: freq_multi.spec.json
+NOTE: PROC FREQ statement used.

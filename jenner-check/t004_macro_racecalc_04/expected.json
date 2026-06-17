@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T04:01:50.740948Z",
+  "_captured_run_id": "r_019ed3bdebaf7701bf943b2b71b069f1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote flags (10 rows",
+    "NOTE: PROC PRINT completed: 10 observations printed, 12 variables",
+    "NOTE: Read 10 rows from loans."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
